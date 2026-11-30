@@ -95,7 +95,6 @@ https://medirozahospital.com/patient/login.php
 
 ### 📸 Screenshot – Patient Login Page
 
-![Login](loginpage.png)
 
 ---
 
@@ -107,9 +106,7 @@ I tested the login form using different username values and compared the error m
 
 **Observation:** Invalid usernames and existing usernames generated different responses, confirming username enumeration.
 
-### 📸 Screenshot – Username Enumeration
 
-![Enumeration](screenshots/milestone-1/M1-03-enumeration.png)
 
 ---
 
@@ -122,6 +119,7 @@ I tested the username input field and observed a MySQL syntax error in the serve
 This indicated that user input was reaching the database query without proper protection.
 
 
+![Login](loginpage.png)
 ---
 
 
@@ -134,17 +132,13 @@ This indicated that user input was reaching the database query without proper pr
 After accessing the patient portal, I identified three available PDF reports and downloaded them for the next milestone.
 
 **Files identified:**
-- `patient_report_1.pdf`
-- `patient_report_2.pdf`
-- `patient_report_3.pdf`
+
 
 ### 📸 Screenshot – Patient Portal
 
-![Patient Portal](screenshots/milestone-1/M1-06-portal.png)
+![Patient Portal](pdfs.png)
 
-### 📸 Screenshot – Three Retrieved PDF Reports
 
-![PDF Reports](screenshots/milestone-1/M1-07-reports.png)
 
 ---
 
@@ -179,11 +173,6 @@ I uploaded each encrypted PDF report to the Hash Calculator and extracted its pa
 
 The extracted hashes were used as input for the password recovery process.
 
-### 📸 Screenshot – PDF Hash Extraction
-
-![Hash Extraction](screenshots/milestone-2/M2-01-hash.png)
-
----
 
 ### Step 2 – Recover the First PDF Password
 
@@ -195,7 +184,7 @@ The password was successfully recovered.
 
 ### 📸 Screenshot – First PDF Password Recovery
 
-![Report 1](screenshots/milestone-2/M2-02-report1.png)
+![Report 1](password.png)
 
 ---
 
@@ -209,7 +198,7 @@ The built-in wordlist successfully identified its password.
 
 ### 📸 Screenshot – Second PDF Password Recovery
 
-![Report 2](screenshots/milestone-2/M2-03-report2.png)
+![Report 2](password1.png)
 
 ---
 
@@ -221,9 +210,6 @@ I submitted the third PDF hash and attempted recovery using the built-in wordlis
 
 The wordlist was exhausted without finding a match, so I moved to an additional recovery method.
 
-### 📸 Screenshot – Initial Wordlist Failure
-
-![Wordlist Failure](screenshots/milestone-2/M2-04-failure.png)
 
 ---
 
@@ -235,9 +221,6 @@ I used the larger JTR wordlist provided by the instructor to perform additional 
 
 This attempt successfully recovered the third PDF password.
 
-### 📸 Screenshot – JTR Wordlist Success
-
-![JTR Success](screenshots/milestone-2/M2-05-jtr.png)
 
 ---
 
@@ -249,9 +232,7 @@ After recovering the password, I used qpdf to create an unlocked copy of the thi
 
 The unlocked file was then ready for further metadata analysis.
 
-### 📸 Screenshot – PDF Decryption Using qpdf
 
-![qpdf](screenshots/milestone-2/M2-06-qpdf.png)
 
 ---
 
@@ -299,7 +280,7 @@ The metadata revealed an author field and a comment containing a clue about an o
 
 ### 📸 Screenshot – PDF Metadata Analysis
 
-![Metadata](screenshots/milestone-3/M3-01-metadata.png)
+![Metadata](exiftool.png)
 
 ---
 
@@ -313,7 +294,7 @@ I connected this clue with the directory discovered earlier during reconnaissanc
 
 ### 📸 Screenshot – Metadata Author and Comments
 
-![Metadata Clue](screenshots/milestone-3/M3-02-clue.png)
+![Metadata Clue](exiftool1.png)
 
 ---
 
@@ -325,9 +306,7 @@ I investigated the `/old/` directory and discovered that directory listing was e
 
 This exposed the filenames of files stored inside the directory, including an old SQL database backup.
 
-### 📸 Screenshot – Exposed Old Directory
 
-![Old Directory](screenshots/milestone-3/M3-03-directory.png)
 
 ---
 
@@ -339,11 +318,6 @@ I identified the database backup file and downloaded it for analysis.
 
 **File identified:** `mediroza_db_backup_2019.sql`
 
-### 📸 Screenshot – SQL Database Backup
-
-![SQL Backup](screenshots/milestone-3/M3-04-backup.png)
-
----
 
 ### Step 5 – Analyse Employee Salary Information
 
@@ -355,7 +329,7 @@ The records included employee names, job titles, departments, and monthly salari
 
 ### 📸 Screenshot – Employee Salary Information
 
-![Staff Data](screenshots/milestone-3/M3-05-staff.png)
+![Staff Data](salary.png)
 
 ---
 
@@ -369,7 +343,7 @@ The information included shareholder names, share percentages, shares held, and 
 
 ### 📸 Screenshot – Hospital Shareholder Information
 
-![Shareholder Data](screenshots/milestone-3/M3-06-shareholders.png)
+![Shareholder Data](shareholders.png)
 
 ---
 
@@ -381,9 +355,6 @@ I compared the author information found in the PDF metadata with the employee re
 
 The matching information helped establish a connection between the metadata clue and the staff database.
 
-### 📸 Screenshot – Metadata and Employee Record Correlation
-
-![Correlation](screenshots/milestone-3/M3-07-correlation.png)
 
 ---
 
@@ -433,11 +404,7 @@ I consolidated the findings identified during the previous three milestones.
 
 I organized the vulnerabilities according to their affected locations, technical details, and potential impact.
 
-### 📸 Screenshot – Vulnerability Findings
 
-![Findings](screenshots/milestone-4/M4-01-findings.png)
-
----
 
 ### Step 2 – Prepare the Executive Summary
 
@@ -447,11 +414,7 @@ I prepared an executive summary describing the purpose of the assessment, the ov
 
 This section provides a high-level overview for readers who may not have a technical background.
 
-### 📸 Screenshot – Executive Summary
 
-<!-- ADD YOUR EXECUTIVE SUMMARY SCREENSHOT HERE -->
-
----
 
 ### Step 3 – Document Scope and Methodology
 
@@ -461,11 +424,6 @@ I documented the authorized target, testing scope, black-box methodology, and as
 
 This section explains what was tested and how the assessment was conducted.
 
-### 📸 Screenshot – Scope and Methodology
-
-<!-- ADD YOUR SCOPE AND METHODOLOGY SCREENSHOT HERE -->
-
----
 
 ### Step 4 – Document Vulnerabilities and Risk Ratings
 
@@ -474,10 +432,6 @@ This section explains what was tested and how the assessment was conducted.
 I documented each vulnerability with its affected location, proof of exploitation, severity, and potential impact.
 
 The findings were classified according to their risk levels: Critical, High, and Medium.
-
-### 📸 Screenshot – Vulnerability Details and Risk Ratings
-
-<!-- ADD YOUR VULNERABILITY DETAILS SCREENSHOT HERE -->
 
 ---
 
@@ -489,11 +443,7 @@ I added practical recommendations for fixing the identified vulnerabilities.
 
 The recommendations covered secure authentication, prepared SQL statements, file access controls, secure backup storage, and metadata protection.
 
-### 📸 Screenshot – Recommendations and Remediation
 
-<!-- ADD YOUR REMEDIATION SCREENSHOT HERE -->
-
----
 
 ### Step 6 – Prepare the Final Penetration Testing Report
 
@@ -503,9 +453,6 @@ I organized the report sections and supporting evidence into a professional docu
 
 The final report included the executive summary, scope, methodology, findings, risk ratings, and remediation recommendations.
 
-### 📸 Screenshot – Final Penetration Testing Report
-
-![Final Report](screenshots/milestone-4/M4-02-report.png)
 
 ---
 
