@@ -198,7 +198,7 @@ The built-in wordlist successfully identified its password.
 
 ### 📸 Screenshot – Second PDF Password Recovery
 
-![Report 2](password1.png)
+![Report 2](pssword1.png)
 
 ---
 
