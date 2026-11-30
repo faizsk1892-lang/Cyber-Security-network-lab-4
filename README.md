@@ -78,7 +78,7 @@ I started by performing basic reconnaissance against the target website. I check
 
 ### 📸 Screenshot – robots.txt
 
-![Robots](screenshots/milestone-1/M1-01-robots.png)
+![Robots](robot.png)
 
 ---
 
@@ -95,7 +95,7 @@ https://medirozahospital.com/patient/login.php
 
 ### 📸 Screenshot – Patient Login Page
 
-![Login](screenshots/milestone-1/M1-02-login.png)
+![Login](loginpage.png)
 
 ---
 
@@ -121,23 +121,9 @@ I tested the username input field and observed a MySQL syntax error in the serve
 
 This indicated that user input was reaching the database query without proper protection.
 
-### 📸 Screenshot – SQL Injection Detection
-
-![SQL Injection](screenshots/milestone-1/M1-04-sqli.png)
 
 ---
 
-### Step 5 – Authentication Bypass
-
-**Tool: Web Browser**
-
-I demonstrated the impact of the identified SQL injection vulnerability within the authorized training environment.
-
-The application allowed access to the restricted patient portal without successfully validating the password.
-
-### 📸 Screenshot – Authentication Bypass
-
-![Login Bypass](screenshots/milestone-1/M1-05-bypass.png)
 
 ---
 
