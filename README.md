@@ -645,29 +645,18 @@ This repository is intended strictly for educational and portfolio purposes.
 
 ---
 
-## 👨‍💻 Author
 
-**Shaikh Faizan Ahmad**
 
-🎓 BSc Information Technology
+## 👨‍💻 Connect With Me
 
-🔐 Cybersecurity | VAPT | SOC Analyst
+**Faizan Shaikh**
 
-**Areas of Interest**
+Cybersecurity Learner | VAPT | SOC Analyst
 
-- Web Application Penetration Testing
-- Vulnerability Assessment
-- SQL Injection
-- Reconnaissance
-- Security Analysis
-- Incident Response
+🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/faizan-shaikh-099803378/)
 
 ---
 
 <p align="center">
-  <b>NETWORKWALKS | BATCH B082 | WEEK 04</b>
-  <br/><br/>
-  <b>LEARN • TEST • ANALYSE • SECURE</b>
-  <br/><br/>
-  <i>Hands-on Cybersecurity Learning & Practical Experience</i>
+  <b>🚀 Keep Learning | Keep Practising | Keep Securing 🚀</b>
 </p>
