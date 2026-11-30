@@ -343,7 +343,7 @@ The information included shareholder names, share percentages, shares held, and 
 
 ### 📸 Screenshot – Hospital Shareholder Information
 
-![Shareholder Data](shareholders.png)
+![Shareholder Data](shareholder.png)
 
 ---
 
